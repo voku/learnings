@@ -2,7 +2,8 @@ import React, { useState, useMemo } from 'react';
 import { LESSONS, AUTHOR_NAME } from './constants';
 import { Category, Lesson } from './types';
 import LessonCard from './components/LessonCard';
-import { Search, Terminal, Coffee, Layers, BrainCircuit, GraduationCap, X, BookOpen, ExternalLink, Github, BookText, Bot } from 'lucide-react';
+import { Search, Terminal, Coffee, Layers, BrainCircuit, GraduationCap, X, BookOpen, ExternalLink, BookText, Bot } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 const App: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
